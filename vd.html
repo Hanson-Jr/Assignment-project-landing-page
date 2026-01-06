@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        .container{
+            background-color: #F1F1F1;
+            gap: 10px;
+        }
+
+        button{
+            padding: 10px 15px;
+            background-color: #4169E1;
+          
+            margin-top: 20px;
+            border: none;
+            text-align: center;
+
+        }
+
+        .square-box{
+             display: flex;
+             align-content: center;
+        }
+
+
+        video {
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px #4169E1; 
+     flex: 1 0;
+     transition: transform 0.3s ease;
+     
+     }
+
+     video:hover{
+        transform: scale(1.03);
+        cursor: pointer;
+     }
+
+     a{
+        text-decoration: none;
+          color: #F1F1F1;
+     }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="Square-box">
+    <video controls width="600" height="400">
+        <source src="vd/vd1.mp4" type="video/mp4">
+         </video>
+
+     <video controls width="600" height="400">
+        <source src="vd/vd2.mp4" type="video/mp4">
+            </video>
+
+     <video controls width="600" height="400">
+        <source src="vd/vd3.mp4" type="video/mp4">
+    </video>
+    </div>
+    </div>
+
+    <button><a href="index.html">Back to Home</a></button>
+</body>
+</html>
